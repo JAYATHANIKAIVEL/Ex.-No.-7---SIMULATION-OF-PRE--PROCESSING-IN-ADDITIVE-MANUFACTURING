@@ -35,7 +35,8 @@
 ### ●	All the processes related to pre-processing will be shown on the screen.
 ### ●	Select CAD file preparation from the visible list.
 ### ●	When the first process is selected then it will open in the blank space in the left side of the screen.
-<img width="720" height="593" alt="Screenshot 2026-12-05 120902" src="https://github.com/user-attachments/assets/b7a01f2b-b402-4b7f-ba24-4a17e828af03" />
+<img width="780" height="666" alt="image" src="https://github.com/user-attachments/assets/dec807af-6441-4e74-b52e-ff580be6e22e" />
+
 
 
 ## OUTPUT:
